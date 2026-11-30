@@ -1,0 +1,63 @@
+com.kubererp.app-navigation-common-2.8.5-0 C:\Users\daudi\.gradle\caches\9.3.1\transforms\07a06047f74756ede816e212c9ed1293\workspace\transformed\navigation-common-2.8.5\res
+com.kubererp.app-lifecycle-runtime-release-1 C:\Users\daudi\.gradle\caches\9.3.1\transforms\09e4317274ce5d529dbefecc4db98974\workspace\transformed\lifecycle-runtime-release\res
+com.kubererp.app-navigation-runtime-2.8.5-2 C:\Users\daudi\.gradle\caches\9.3.1\transforms\11d9ea584f7437ceebd71032cde5da82\workspace\transformed\navigation-runtime-2.8.5\res
+com.kubererp.app-navigation-compose-2.8.5-3 C:\Users\daudi\.gradle\caches\9.3.1\transforms\1217c82a0c9b6aaddca2a3f53165463a\workspace\transformed\navigation-compose-2.8.5\res
+com.kubererp.app-runtime-saveable-release-4 C:\Users\daudi\.gradle\caches\9.3.1\transforms\14619d6b006f6d297675b61731c1267b\workspace\transformed\runtime-saveable-release\res
+com.kubererp.app-lifecycle-viewmodel-release-5 C:\Users\daudi\.gradle\caches\9.3.1\transforms\1549ef32d05e3b3b5f03f36919e699c0\workspace\transformed\lifecycle-viewmodel-release\res
+com.kubererp.app-lifecycle-viewmodel-ktx-2.8.7-6 C:\Users\daudi\.gradle\caches\9.3.1\transforms\1f430087197eca971b0d2359253e2861\workspace\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.kubererp.app-core-runtime-2.2.0-7 C:\Users\daudi\.gradle\caches\9.3.1\transforms\1fe252ac7fe97fe470e076e713150ac2\workspace\transformed\core-runtime-2.2.0\res
+com.kubererp.app-material-icons-core-release-8 C:\Users\daudi\.gradle\caches\9.3.1\transforms\23489827ef1ca9dda5ef28ae2db10dba\workspace\transformed\material-icons-core-release\res
+com.kubererp.app-material-icons-extended-release-9 C:\Users\daudi\.gradle\caches\9.3.1\transforms\24a2678cba52cf5fff5f0afbdf37746d\workspace\transformed\material-icons-extended-release\res
+com.kubererp.app-sqlite-framework-2.4.0-10 C:\Users\daudi\.gradle\caches\9.3.1\transforms\29262186839065a48cc5076219ba1461\workspace\transformed\sqlite-framework-2.4.0\res
+com.kubererp.app-material-ripple-release-11 C:\Users\daudi\.gradle\caches\9.3.1\transforms\2a2e1f207ed872b943d3a5deac5ac1f7\workspace\transformed\material-ripple-release\res
+com.kubererp.app-savedstate-1.2.1-12 C:\Users\daudi\.gradle\caches\9.3.1\transforms\2d6f1132ea9a52f556c86063c548ab48\workspace\transformed\savedstate-1.2.1\res
+com.kubererp.app-datastore-preferences-release-13 C:\Users\daudi\.gradle\caches\9.3.1\transforms\3953014e0d059e1679bb250b3d748a1d\workspace\transformed\datastore-preferences-release\res
+com.kubererp.app-startup-runtime-1.1.1-14 C:\Users\daudi\.gradle\caches\9.3.1\transforms\3dc922e12f496b0028d63ff43c743817\workspace\transformed\startup-runtime-1.1.1\res
+com.kubererp.app-sqlite-2.4.0-15 C:\Users\daudi\.gradle\caches\9.3.1\transforms\41e85c60e723ea1ee7fa4ee6ccecb123\workspace\transformed\sqlite-2.4.0\res
+com.kubererp.app-runtime-release-16 C:\Users\daudi\.gradle\caches\9.3.1\transforms\505bb54f18eab6cf6ce77ca7b47c8041\workspace\transformed\runtime-release\res
+com.kubererp.app-customview-poolingcontainer-1.0.0-17 C:\Users\daudi\.gradle\caches\9.3.1\transforms\57b495e834f7237a05fd4d63ced50474\workspace\transformed\customview-poolingcontainer-1.0.0\res
+com.kubererp.app-ui-tooling-data-release-18 C:\Users\daudi\.gradle\caches\9.3.1\transforms\5a58e01a84a69e9fca76ca78c293529c\workspace\transformed\ui-tooling-data-release\res
+com.kubererp.app-profileinstaller-1.3.1-19 C:\Users\daudi\.gradle\caches\9.3.1\transforms\5aa6c7e8d6f23435e21a0d71aa62dea4\workspace\transformed\profileinstaller-1.3.1\res
+com.kubererp.app-room-runtime-2.6.1-20 C:\Users\daudi\.gradle\caches\9.3.1\transforms\66e278f168dab6d64acf803a2e59c960\workspace\transformed\room-runtime-2.6.1\res
+com.kubererp.app-navigation-common-ktx-2.8.5-21 C:\Users\daudi\.gradle\caches\9.3.1\transforms\6fd427a118e26a9fac3e7cfef3afa057\workspace\transformed\navigation-common-ktx-2.8.5\res
+com.kubererp.app-lifecycle-process-2.8.7-22 C:\Users\daudi\.gradle\caches\9.3.1\transforms\755fd674ce39af449a9e2857845e6939\workspace\transformed\lifecycle-process-2.8.7\res
+com.kubererp.app-ui-tooling-preview-release-23 C:\Users\daudi\.gradle\caches\9.3.1\transforms\75648a529944e5da57fd3adc69e718a3\workspace\transformed\ui-tooling-preview-release\res
+com.kubererp.app-lifecycle-runtime-ktx-release-24 C:\Users\daudi\.gradle\caches\9.3.1\transforms\7a52f16bfe9fc4cd58743ccee409c4e2\workspace\transformed\lifecycle-runtime-ktx-release\res
+com.kubererp.app-activity-1.9.3-25 C:\Users\daudi\.gradle\caches\9.3.1\transforms\8165f27580b61da643262361d7ed3d21\workspace\transformed\activity-1.9.3\res
+com.kubererp.app-ui-unit-release-26 C:\Users\daudi\.gradle\caches\9.3.1\transforms\879872127c402319283f4d6ae5b1e1d9\workspace\transformed\ui-unit-release\res
+com.kubererp.app-lifecycle-viewmodel-savedstate-2.8.7-27 C:\Users\daudi\.gradle\caches\9.3.1\transforms\89388a019e8259a4ca85e7e7865cadb8\workspace\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.kubererp.app-lifecycle-runtime-compose-release-28 C:\Users\daudi\.gradle\caches\9.3.1\transforms\8fb26228d6d80756756720f7a5782de7\workspace\transformed\lifecycle-runtime-compose-release\res
+com.kubererp.app-graphics-path-1.0.1-29 C:\Users\daudi\.gradle\caches\9.3.1\transforms\925af1ad0fb759d568529f8715b77aea\workspace\transformed\graphics-path-1.0.1\res
+com.kubererp.app-datastore-release-30 C:\Users\daudi\.gradle\caches\9.3.1\transforms\9313c6f2687af19e966242b3d49a19b5\workspace\transformed\datastore-release\res
+com.kubererp.app-foundation-layout-release-31 C:\Users\daudi\.gradle\caches\9.3.1\transforms\9da6198505d9ce79f1ae63b995cb8d36\workspace\transformed\foundation-layout-release\res
+com.kubererp.app-ui-tooling-release-32 C:\Users\daudi\.gradle\caches\9.3.1\transforms\a353d44831c17db16b13046723175dc6\workspace\transformed\ui-tooling-release\res
+com.kubererp.app-ui-util-release-33 C:\Users\daudi\.gradle\caches\9.3.1\transforms\a3c937188bcbd6f4562f9aeeb98afba3\workspace\transformed\ui-util-release\res
+com.kubererp.app-animation-core-release-34 C:\Users\daudi\.gradle\caches\9.3.1\transforms\a556a2ab91ecab5d8c182af64697d46f\workspace\transformed\animation-core-release\res
+com.kubererp.app-lifecycle-viewmodel-compose-release-35 C:\Users\daudi\.gradle\caches\9.3.1\transforms\a646a541786f6cec71811a1542391d9f\workspace\transformed\lifecycle-viewmodel-compose-release\res
+com.kubererp.app-activity-ktx-1.9.3-36 C:\Users\daudi\.gradle\caches\9.3.1\transforms\aaa836d1b250e40375c8a1eaff13c305\workspace\transformed\activity-ktx-1.9.3\res
+com.kubererp.app-ui-release-37 C:\Users\daudi\.gradle\caches\9.3.1\transforms\add266b4b659164e44d6eea459476594\workspace\transformed\ui-release\res
+com.kubererp.app-material-release-38 C:\Users\daudi\.gradle\caches\9.3.1\transforms\bbf34a18f5ba2dcc343b416241dd2fa7\workspace\transformed\material-release\res
+com.kubererp.app-datastore-core-release-39 C:\Users\daudi\.gradle\caches\9.3.1\transforms\be361345672126248f4f25e1d8dc8e19\workspace\transformed\datastore-core-release\res
+com.kubererp.app-ui-graphics-release-40 C:\Users\daudi\.gradle\caches\9.3.1\transforms\be9dd487fd53b30c949cff62ed2c3fa1\workspace\transformed\ui-graphics-release\res
+com.kubererp.app-activity-compose-1.9.3-41 C:\Users\daudi\.gradle\caches\9.3.1\transforms\bf848203abd47582034d1e6b813ed923\workspace\transformed\activity-compose-1.9.3\res
+com.kubererp.app-ui-text-release-42 C:\Users\daudi\.gradle\caches\9.3.1\transforms\c25e7a2aa96d92473d7878b3d6b2fa4e\workspace\transformed\ui-text-release\res
+com.kubererp.app-core-ktx-1.15.0-43 C:\Users\daudi\.gradle\caches\9.3.1\transforms\ce0bbdd6487dbab605b10578ebadb895\workspace\transformed\core-ktx-1.15.0\res
+com.kubererp.app-annotation-experimental-1.4.1-44 C:\Users\daudi\.gradle\caches\9.3.1\transforms\d2721655ae4e9d03711def22095e3583\workspace\transformed\annotation-experimental-1.4.1\res
+com.kubererp.app-lifecycle-livedata-core-2.8.7-45 C:\Users\daudi\.gradle\caches\9.3.1\transforms\d2c64fb2fa35d2b9272db7c54340f1c2\workspace\transformed\lifecycle-livedata-core-2.8.7\res
+com.kubererp.app-material3-release-46 C:\Users\daudi\.gradle\caches\9.3.1\transforms\dbcecfc319b5ac4fff5cac9b1c783c5d\workspace\transformed\material3-release\res
+com.kubererp.app-core-1.15.0-47 C:\Users\daudi\.gradle\caches\9.3.1\transforms\dc68fd7b6f648c0182f7b4b7b24695b2\workspace\transformed\core-1.15.0\res
+com.kubererp.app-animation-release-48 C:\Users\daudi\.gradle\caches\9.3.1\transforms\de5af25fc178f05da9bd6b1b7eb80e1d\workspace\transformed\animation-release\res
+com.kubererp.app-navigation-runtime-ktx-2.8.5-49 C:\Users\daudi\.gradle\caches\9.3.1\transforms\e113851808f996d730bb4847b134c7c2\workspace\transformed\navigation-runtime-ktx-2.8.5\res
+com.kubererp.app-tracing-1.2.0-50 C:\Users\daudi\.gradle\caches\9.3.1\transforms\e19a8b5f2f0b19ba93d629c8af35c885\workspace\transformed\tracing-1.2.0\res
+com.kubererp.app-foundation-release-51 C:\Users\daudi\.gradle\caches\9.3.1\transforms\e6fc9c4c7d01e4f44db3a119a39d08bb\workspace\transformed\foundation-release\res
+com.kubererp.app-emoji2-1.3.0-52 C:\Users\daudi\.gradle\caches\9.3.1\transforms\e6feade6f420ee2b83c0982f55ec8991\workspace\transformed\emoji2-1.3.0\res
+com.kubererp.app-ui-geometry-release-53 C:\Users\daudi\.gradle\caches\9.3.1\transforms\e7b3ceee9ea158a3880f638a1d867748\workspace\transformed\ui-geometry-release\res
+com.kubererp.app-savedstate-ktx-1.2.1-54 C:\Users\daudi\.gradle\caches\9.3.1\transforms\e7d78a61e7a2bb05b26fffa2e42703ec\workspace\transformed\savedstate-ktx-1.2.1\res
+com.kubererp.app-room-ktx-2.6.1-55 C:\Users\daudi\.gradle\caches\9.3.1\transforms\f70db54cb831b4b00c5fce80a21587aa\workspace\transformed\room-ktx-2.6.1\res
+com.kubererp.app-pngs-56 C:\Users\daudi\gam_dev - Copy\KuberERP\app\build\generated\res\pngs\debug
+com.kubererp.app-resValues-57 C:\Users\daudi\gam_dev - Copy\KuberERP\app\build\generated\res\resValues\debug
+com.kubererp.app-packageDebugResources-58 C:\Users\daudi\gam_dev - Copy\KuberERP\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.kubererp.app-packageDebugResources-59 C:\Users\daudi\gam_dev - Copy\KuberERP\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.kubererp.app-debug-60 C:\Users\daudi\gam_dev - Copy\KuberERP\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.kubererp.app-debug-61 C:\Users\daudi\gam_dev - Copy\KuberERP\app\src\debug\res
+com.kubererp.app-main-62 C:\Users\daudi\gam_dev - Copy\KuberERP\app\src\main\res
